@@ -1,0 +1,12 @@
+{
+  "name": "lease-tracker",
+  "version": "0.1.0",
+  "type": "module",
+  "bin": {
+    "lease": "./src/cli.js"
+  },
+  "scripts": {
+    "lint": "node ./scripts/lint.js",
+    "test": "node ./tests/smoke.js"
+  }
+}
