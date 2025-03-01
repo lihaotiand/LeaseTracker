@@ -6,6 +6,10 @@ const store = new LeaseStore("./data/leases.json");
 const [,, cmd, ...args] = process.argv;
 
 function printUsage() {
+  console.log("Examples: lease add <name> <monthly> <YYYY-MM-DD>")
+  console.log("          lease list")
+  console.log("          lease pay <name> <YYYY-MM-DD> <amount>")
+  console.log("          lease due <name> [from]")
   console.log("Usage: lease <add|list|pay|due>");
 }
 
