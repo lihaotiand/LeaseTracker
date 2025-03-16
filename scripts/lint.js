@@ -6,4 +6,4 @@ for (const f of files) {
   if (s.includes('\t')) { console.log('tab found in', f); bad++; }
 }
 if (bad) process.exit(1);
-console.log('ok');
+console.log('lint ok');
