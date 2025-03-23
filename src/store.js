@@ -18,7 +18,7 @@ export class LeaseStore {
   get(name) { return this.list().find(l => l.name === name); }
   addLease({ name, monthly, start }) {
     const data = this._read();
-    if (data.leases.some(l => l.name === name)) throw new Error('duplicate');
+    if (data.leases.some(l => l.name === name)) throw new Error('lease already exists');
     data.leases.push({ name, monthly, start, payments: [] });
     this._write(data);
   }
