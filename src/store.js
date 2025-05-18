@@ -19,8 +19,10 @@ export class LeaseStore {
   addLease({ name, monthly, start }) {
     const data = this._read();
     if (data.leases.some(l => l.name === name)) throw new Error('lease already exists');
-    data.leases.push({ name, monthly, start, payments: [] });
+    const entry = { name, monthly, start, payments: [] };
+    data.leases.push(entry);
     this._write(data);
+    return entry;
   }
   addPayment(name, payment) {
     const data = this._read();
