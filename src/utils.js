@@ -1,5 +1,5 @@
 export function formatMoney(n) {
-  return n.toFixed(2);
+  return Number(n).toFixed(2);
 }
 
 export function nextReminder(lease, from = new Date().toISOString().slice(0,10)) {
