@@ -8,5 +8,11 @@
   "scripts": {
     "lint": "node ./scripts/lint.js",
     "test": "node ./tests/smoke.js"
-  }
+  },
+  "files": [
+    "src",
+    "scripts",
+    "README.md",
+    "LICENSE"
+  ]
 }
